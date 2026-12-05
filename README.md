@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/auto-role)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Auto Role` `Events` `Bot` `Code`
 
 ## 🚀 Setup
