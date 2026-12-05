@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/auto-role)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Auto Role` `Events` `Bot` `Code`
+`Discord` `discord.js` `Auto Role` `Events` `Bot` `Code`
 
 ## 🚀 Setup
 1. Copy the code into a `guildMemberAdd.js` file inside the `events` folder of your bot project, and make sure your event loader passes the member to `execute`
