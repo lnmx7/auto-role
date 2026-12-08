@@ -2,7 +2,7 @@
 
 > Ready Discord.js code that gives every new member a role the moment they join the server, with a separate option for bots, a check that the role exists and sits below the bot's role, and clear console warnings when something is wrong.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/auto-role)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/auto-role)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Auto Role` `Events` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`guildMemberAdd.js`](guildMemberAdd.js).
 كود Discord.js جاهز يعطي كل عضو جديد رتبة تلقائياً لحظة دخوله السيرفر، مع خيار منفصل للبوتات، وفحص إن الرتبة موجودة وإن رتبة البوت فوقها، ورسائل واضحة في الكونسول لو في مشكلة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/auto-role/releases)
